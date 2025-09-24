@@ -1,0 +1,5 @@
+# Database Configuration
+# Copy this file to config.properties and fill in your actual values
+db.url=jdbc:mysql://your-database-host:port/database-name
+db.user=your-username
+db.password=your-password
